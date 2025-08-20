@@ -1,0 +1,4 @@
+poky/build/
+poky/tmp/
+poky/downloads/
+poky/sstate-cache/
